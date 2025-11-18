@@ -25,7 +25,14 @@ button.onclick = getSum;
  * 
  */
 function getSum(){
-    let val = parseInt(input.value);
+    let val = parseInt(input.value)
+    let sum = 0;
+    for(let i = 1; i < val; i++)
+    {
+        sum += i;
+    }
+
+    result.innerText = sum;
 }
 
 
